@@ -1,6 +1,6 @@
 module github.com/ekristen/cast
 
-go 1.26.0
+go 1.27.0
 
 toolchain go1.27.5
 
@@ -16,7 +16,7 @@ require (
 	github.com/otiai10/copy v1.14.1
 	github.com/pkg/errors v0.9.1
 	github.com/rancher/wrangler v0.8.6
-	github.com/sigstore/cosign/v2 v2.6.5
+	github.com/sigstore/cosign/v2 v2.6.6
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.14.0
